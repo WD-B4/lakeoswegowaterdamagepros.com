@@ -1,0 +1,3 @@
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('mobile-nav');if(!b||!m)return;
+b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.setAttribute('aria-label',o?'Open menu':'Close menu');if(o){m.setAttribute('hidden','')}else{m.removeAttribute('hidden')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){b.click();b.focus()}});})();
